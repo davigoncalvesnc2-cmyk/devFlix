@@ -1,0 +1,224 @@
+/* Resetando página */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background-color: #141414;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+
+.header-principal {
+
+    background-color: rgba(0, 0, 0 0.9);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Ajeitando o cabeçalho */
+.flex-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+
+    font-family: 'Bebas Neue', cursive;
+    color: #e50914;
+    font-family: 2.5rem;
+    letter-spacing: 2px;
+}
+
+.logo-span {
+
+    color: #fff;
+
+}
+
+/* Arrumando o menu */
+.flex-menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+/* Links tag a */
+.flex-menu a {
+    text-decoration: none;
+    color: #e5e5e5;
+    font-size: 0.9rem;
+    transition: 03s;
+}
+
+.flex-menu a:hover {
+
+    color: #fff;
+}
+
+.avatar {
+
+    width: 35px;
+    border-radius: 4px;
+}
+
+/* banner destaque */
+.banner-destaque {
+    height: 70vh;
+    background: linear-gradient(to right, #141414, transparent), url('https://images.unsplash.com/photo-1614850523296-d8c1af93d400?w=1200&fit=crop');
+    background-size: cover;
+    display: flex;
+
+
+    display: flex;
+    align-items: center;
+}
+
+.content-banner {
+    max-width: 600px;
+}
+
+.titulo-filme {
+
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+
+}
+
+.sinopse {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #CCCC;
+}
+
+.botoes-acao {
+    display: flex;
+    gap: 15px;
+    
+}
+
+.btn{
+
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+
+}
+
+.btn-play{
+
+    background-color: #fff;
+    color: #000000;   
+
+}
+
+.btn-info{
+ 
+     background-color: #e50914;
+     color: #fff;
+
+}
+
+/* Grade de filmes */
+.sessao-titulo{
+    margin:40px 0 20px;
+    font-size: 1.5rem;
+    
+}
+
+.grid-filmes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+
+}
+
+.card-filme{
+
+    flex: 1 1 200px;
+    max-width: 280px;
+    background-color: #1a1a1a1a;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.3s;
+
+}
+
+.card-filme:hover{
+
+    transform: scale(1.05);
+
+  
+}
+
+.card-filme img{
+
+    width: 100%;
+    display: block;
+    
+}
+
+.card-info{
+    padding: 15px;
+
+}
+
+.card-header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.nota{
+
+    color: #fff;
+    font-size: bold;             
+}
+
+
+.rodape{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    background-color: #e50914;
+    padding: 20px 0;
+    margin-top: 50px;
+    
+    
+    
+    
+    
+    
+    
+    ;
+}
